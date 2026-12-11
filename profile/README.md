@@ -4,8 +4,10 @@
 
 <br/>
 
+<a href="https://prime-publisher.com/"><img src="https://img.shields.io/badge/Website-prime--publisher.com-ff4d6d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="https://prime-publisher.com/sdk/"><img src="https://img.shields.io/badge/SDK-Documentation-7c5cff?style=for-the-badge&logo=readthedocs&logoColor=white" alt="SDK Documentation"/></a>
+<a href="https://github.com/Prime-SDK"><img src="https://img.shields.io/badge/Prime_SDK-GitHub-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Prime SDK on GitHub"/></a>
 <a href="mailto:primewebpublish@gmail.com"><img src="https://img.shields.io/badge/Contact_us-primewebpublish%40gmail.com-ff8a3d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Prime-SDK"><img src="https://img.shields.io/badge/Prime_SDK-SDK_%26_Docs-7c5cff?style=for-the-badge&logo=github&logoColor=white" alt="Prime SDK — SDK & Docs"/></a>
 
 <br/><br/>
 
@@ -62,7 +64,7 @@ from technical preparation to launch and post-launch support.
 
 | 🕹️ Web games | 📱 Mobile games | 🎮 Console releases |
 |:---:|:---:|:---:|
-| **🤝 Publishing support** | **📚 SDK documentation** | **🔬 Technical review & optimization** |
+| **🤝 Publishing support** | **📚 [SDK documentation](https://prime-publisher.com/sdk/)** | **🔬 Technical review & optimization** |
 
 </div>
 
@@ -102,6 +104,8 @@ from technical preparation to launch and post-launch support.
 
 **Направления:** веб-игры · мобильные игры · консольные релизы · издательская поддержка · документация SDK · технический аудит и оптимизация
 
+🌐 Сайт: **[prime-publisher.com](https://prime-publisher.com/)** · 📚 Документация SDK: **[prime-publisher.com/sdk](https://prime-publisher.com/sdk/)**
+
 📩 По вопросам сотрудничества: **primewebpublish@gmail.com**
 
 </details>
@@ -113,7 +117,7 @@ from technical preparation to launch and post-launch support.
 ### 🤝 Let's launch your game together
 
 For business inquiries and partnership opportunities:<br/>
-📩 **[primewebpublish@gmail.com](mailto:primewebpublish@gmail.com)**
+📩 **[primewebpublish@gmail.com](mailto:primewebpublish@gmail.com)** &nbsp;·&nbsp; 🌐 **[prime-publisher.com](https://prime-publisher.com/)**
 
 <sub>© Prime Publisher · Game development & publishing</sub>
 
