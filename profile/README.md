@@ -47,9 +47,11 @@ from technical preparation to launch and post-launch support.
 <div align="center">
 
 <h3>
-🎮 Your game &nbsp;→&nbsp; 🔍 Technical audit &nbsp;→&nbsp; ⚙️ Porting & optimization &nbsp;→&nbsp; 🔌 SDK · Ads · Analytics
+🎮&nbsp;Your&nbsp;game &nbsp;→&nbsp; 🔍&nbsp;Technical&nbsp;audit &nbsp;→&nbsp; ⚙️&nbsp;Porting&nbsp;&amp;&nbsp;optimization
 <br/><br/>
-→&nbsp; 🧪 QA &nbsp;→&nbsp; 🚀 Release &nbsp;→&nbsp; 📈 Post-launch support
+→&nbsp; 🔌&nbsp;SDK&nbsp;·&nbsp;Ads&nbsp;·&nbsp;Analytics &nbsp;→&nbsp; 🧪&nbsp;QA
+<br/><br/>
+→&nbsp; 🚀&nbsp;Release &nbsp;→&nbsp; 📈&nbsp;Post-launch&nbsp;support
 </h3>
 
 </div>
