@@ -5,7 +5,7 @@
 <br/>
 
 <a href="mailto:primewebpublish@gmail.com"><img src="https://img.shields.io/badge/Contact_us-primewebpublish%40gmail.com-ff8a3d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://prime-publisher.github.io/SDK-Documentation/"><img src="https://img.shields.io/badge/SDK-Documentation-7c5cff?style=for-the-badge&logo=readthedocs&logoColor=white" alt="SDK Documentation"/></a>
+<a href="https://github.com/Prime-SDK"><img src="https://img.shields.io/badge/Prime_SDK-SDK_%26_Docs-7c5cff?style=for-the-badge&logo=github&logoColor=white" alt="Prime SDK — SDK & Docs"/></a>
 
 <br/><br/>
 
