@@ -44,15 +44,15 @@ from technical preparation to launch and post-launch support.
 
 ## 🧭 How we work
 
-```mermaid
-flowchart LR
-    A["🎮 Your game"] --> B["🔍 Technical audit"]
-    B --> C["⚙️ Porting & optimization"]
-    C --> D["🔌 SDK · Ads · Analytics"]
-    D --> E["🧪 QA"]
-    E --> F["🚀 Release"]
-    F --> G["📈 Post-launch support"]
-```
+<div align="center">
+
+<h3>
+🎮 Your game &nbsp;→&nbsp; 🔍 Technical audit &nbsp;→&nbsp; ⚙️ Porting & optimization &nbsp;→&nbsp; 🔌 SDK · Ads · Analytics
+<br/><br/>
+→&nbsp; 🧪 QA &nbsp;→&nbsp; 🚀 Release &nbsp;→&nbsp; 📈 Post-launch support
+</h3>
+
+</div>
 
 ## 🌐 Focus areas
 
