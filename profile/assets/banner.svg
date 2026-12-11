@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Prime Publisher — Game Development, Porting and Publishing">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f1a"/>
+      <stop offset="0.55" stop-color="#151a33"/>
+      <stop offset="1" stop-color="#2a1030"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd27a"/>
+      <stop offset="0.5" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ff4d6d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff8a3d" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <style>
+      .spark { fill: #ffb45c; animation: rise 6s linear infinite; opacity: 0; }
+      .s2 { animation-delay: 1.2s; } .s3 { animation-delay: 2.4s; }
+      .s4 { animation-delay: 3.6s; } .s5 { animation-delay: 4.8s; } .s6 { animation-delay: 0.6s; }
+      @keyframes rise {
+        0% { transform: translateY(0); opacity: 0; }
+        15% { opacity: 0.9; }
+        100% { transform: translateY(-190px); opacity: 0; }
+      }
+      .pulse { animation: pulse 4s ease-in-out infinite; transform-origin: 980px 170px; }
+      @keyframes pulse { 0%,100% { opacity: 0.55; } 50% { opacity: 1; } }
+      .font { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+
+  <!-- glow behind emblem -->
+  <circle class="pulse" cx="980" cy="170" r="170" fill="url(#glow)"/>
+
+  <!-- emblem: stylised hexagon + play triangle -->
+  <g transform="translate(980 165)">
+    <polygon points="0,-92 80,-46 80,46 0,92 -80,46 -80,-46" fill="none" stroke="url(#title)" stroke-width="5"/>
+    <polygon points="0,-66 57,-33 57,33 0,66 -57,33 -57,-33" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.15" stroke-width="2"/>
+    <path d="M-18,-30 L32,0 L-18,30 Z" fill="url(#title)"/>
+  </g>
+
+  <!-- sparks -->
+  <g>
+    <circle class="spark"    cx="930"  cy="270" r="3"/>
+    <circle class="spark s2" cx="1010" cy="280" r="2.5"/>
+    <circle class="spark s3" cx="960"  cy="290" r="2"/>
+    <circle class="spark s4" cx="1050" cy="275" r="3"/>
+    <circle class="spark s5" cx="900"  cy="285" r="2"/>
+    <circle class="spark s6" cx="985"  cy="295" r="2.5"/>
+  </g>
+
+  <!-- text -->
+  <g class="font">
+    <text x="80" y="92" fill="#ffffff" fill-opacity="0.55" font-size="18" letter-spacing="6" font-weight="600">GAME DEVELOPMENT TEAM</text>
+    <text x="76" y="172" fill="url(#title)" font-size="76" font-weight="800" letter-spacing="1">PRIME PUBLISHER</text>
+    <text x="80" y="218" fill="#e6e9f2" font-size="24" font-weight="400">Development · Porting · Publishing</text>
+
+    <!-- platform pills -->
+    <g font-size="15" font-weight="600" fill="#e6e9f2">
+      <rect x="80"  y="246" width="92"  height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+      <text x="126" y="267" text-anchor="middle">WebGL</text>
+      <rect x="184" y="246" width="96"  height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+      <text x="232" y="267" text-anchor="middle">Mobile</text>
+      <rect x="292" y="246" width="104" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+      <text x="344" y="267" text-anchor="middle">Console</text>
+      <rect x="408" y="246" width="88"  height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+      <text x="452" y="267" text-anchor="middle">PC</text>
+    </g>
+  </g>
+</svg>

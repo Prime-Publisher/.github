@@ -1,34 +1,118 @@
-## 🇬🇧 About us
+<div align="center">
 
-**Prime Forge** is a game development and publishing team focused on building, adapting and releasing games across multiple platforms.
+<img src="./assets/banner.svg" alt="Prime Publisher — Development · Porting · Publishing" width="100%"/>
 
-We work with WebGL, mobile and console projects, helping games move from technical preparation to release and post-launch support.
+<br/>
 
-Our goal is to make games stable, accessible and ready for launch on international platforms.
+<a href="mailto:primewebpublish@gmail.com"><img src="https://img.shields.io/badge/Contact_us-primewebpublish%40gmail.com-ff8a3d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://prime-publisher.github.io/SDK-Documentation/"><img src="https://img.shields.io/badge/MirraSDK-Documentation-7c5cff?style=for-the-badge&logo=readthedocs&logoColor=white" alt="SDK Documentation"/></a>
 
-### What we do
+<br/><br/>
 
+**Prime Publisher** is a game development and publishing team.<br/>
+We build, adapt and release games across web, mobile and console platforms —<br/>
+from technical preparation to launch and post-launch support.
+
+</div>
+
+<br/>
+
+## 🎯 What we do
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛠️ Development & Porting
 - Game development and project improvements
 - Porting and platform adaptation
 - WebGL optimization and browser build preparation
 - SDK, analytics, ads and payment integrations
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 Release & Growth
 - Store and platform release preparation
 - QA, technical audits and release support
-- Marketing materials, trailers and game page preparation
+- Marketing materials and trailers
+- Game page preparation for storefronts
 
-### Focus areas
+</td>
+</tr>
+</table>
 
-- Web games
-- Mobile games
-- Console releases
-- Publishing support
-- SDK documentation
-- Technical review and optimization
+## 🧭 How we work
+
+```mermaid
+flowchart LR
+    A["🎮 Your game"] --> B["🔍 Technical audit"]
+    B --> C["⚙️ Porting & optimization"]
+    C --> D["🔌 SDK · Ads · Analytics"]
+    D --> E["🧪 QA"]
+    E --> F["🚀 Release"]
+    F --> G["📈 Post-launch support"]
+```
+
+## 🌐 Focus areas
+
+<div align="center">
+
+| 🕹️ Web games | 📱 Mobile games | 🎮 Console releases |
+|:---:|:---:|:---:|
+| **🤝 Publishing support** | **📚 SDK documentation** | **🔬 Technical review & optimization** |
+
+</div>
+
+## 🧰 Tech stack
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
+<img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
+<img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS"/>
+<img src="https://img.shields.io/badge/HLSL%20%2F%20GLSL-5586A4?style=flat-square&logo=opengl&logoColor=white" alt="Shaders"/>
+
+</div>
+
+<br/>
+
+<details>
+<summary><b>🇷🇺 О нас (на русском)</b></summary>
+
+<br/>
+
+**Prime Publisher** — команда разработки и издания игр. Мы создаём, адаптируем и выпускаем игры для веба, мобильных устройств и консолей — от технической подготовки до релиза и поддержки после запуска.
+
+**Чем мы занимаемся**
+- Разработка игр и доработка проектов
+- Портирование и адаптация под платформы
+- Оптимизация WebGL и подготовка браузерных сборок
+- Интеграция SDK, аналитики, рекламы и платежей
+- Подготовка к релизу в сторах и на площадках
+- QA, технические аудиты и сопровождение релиза
+- Маркетинговые материалы, трейлеры и страницы игр
+
+**Направления:** веб-игры · мобильные игры · консольные релизы · издательская поддержка · документация SDK · технический аудит и оптимизация
+
+📩 По вопросам сотрудничества: **primewebpublish@gmail.com**
+
+</details>
 
 ---
 
-## Contacts
+<div align="center">
 
-For business inquiries and partnership opportunities, please contact us:
+### 🤝 Let's launch your game together
 
-**Email:** primewebpublish@gmail.com
+For business inquiries and partnership opportunities:<br/>
+📩 **[primewebpublish@gmail.com](mailto:primewebpublish@gmail.com)**
+
+<sub>© Prime Publisher · Game development & publishing</sub>
+
+</div>
